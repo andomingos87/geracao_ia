@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 100 100"
+  width="100"
+  height="100"
+  role="img"
+  aria-label="Geração IA — glyph">
+  <title>Geração IA</title>
+  <desc>Glyph primário [IA]. Use isolado em favicons (a partir de 32px), avatar do Instagram, watermarks. Cores assumem fundo escuro — para fundo claro, trocar fill #FAFAFA por #09090B.</desc>
+  <text x="50" y="64"
+    font-family="Geist, 'Geist Sans', Inter, system-ui, -apple-system, sans-serif"
+    font-size="44"
+    font-weight="600"
+    letter-spacing="-0.9"
+    fill="#FAFAFA"
+    text-anchor="middle">
+    <tspan font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, monospace"
+      font-weight="500"
+      fill="#6366F1">[</tspan>IA<tspan font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, monospace"
+      font-weight="500"
+      fill="#6366F1">]</tspan>
+  </text>
+</svg>

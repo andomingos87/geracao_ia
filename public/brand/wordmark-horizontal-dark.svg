@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 300 80"
+  width="300"
+  height="80"
+  role="img"
+  aria-label="Geração IA">
+  <title>Geração IA</title>
+  <desc>Lockup horizontal para fundo claro. Use sobre #FAFAFA ou #FFFFFF. Em produção, converter texto em paths ou garantir que Geist Sans e Geist Mono estejam carregados.</desc>
+  <text x="20" y="52"
+    font-family="Geist, 'Geist Sans', Inter, system-ui, -apple-system, sans-serif"
+    font-size="40"
+    font-weight="600"
+    letter-spacing="-0.8"
+    fill="#09090B">
+    <tspan font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, monospace"
+      font-weight="500"
+      fill="#6366F1">[</tspan>Geração IA<tspan font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, monospace"
+      font-weight="500"
+      fill="#6366F1">]</tspan>
+  </text>
+</svg>

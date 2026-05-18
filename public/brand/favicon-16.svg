@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 16 16"
+  width="16"
+  height="16"
+  role="img"
+  aria-label="Geração IA">
+  <title>Geração IA</title>
+  <desc>Favicon 16px. Bracket sólido desenhado como path para zero dependência de fonte. Para tamanhos >= 32px, use glyph.svg.</desc>
+  <rect width="16" height="16" rx="2" fill="#6366F1"/>
+  <path d="M4 3 H9 V5 H6 V11 H9 V13 H4 Z" fill="#FAFAFA"/>
+</svg>

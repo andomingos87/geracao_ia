@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 220 130"
+  width="220"
+  height="130"
+  role="img"
+  aria-label="Geração IA">
+  <title>Geração IA</title>
+  <desc>Lockup vertical com brackets em diagonal (canto superior esquerdo abre, canto inferior direito fecha). Uso em quadrados, avatares grandes, capas verticais. Sobre fundo escuro.</desc>
+  <text x="20" y="55"
+    font-family="Geist, 'Geist Sans', Inter, system-ui, -apple-system, sans-serif"
+    font-size="36"
+    font-weight="600"
+    letter-spacing="-0.7"
+    fill="#FAFAFA"
+    text-anchor="start">
+    <tspan font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, monospace"
+      font-weight="500"
+      fill="#6366F1">[</tspan> Geração
+  </text>
+  <text x="200" y="105"
+    font-family="Geist, 'Geist Sans', Inter, system-ui, -apple-system, sans-serif"
+    font-size="36"
+    font-weight="600"
+    letter-spacing="-0.7"
+    fill="#FAFAFA"
+    text-anchor="end">IA <tspan font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, monospace"
+      font-weight="500"
+      fill="#6366F1">]</tspan>
+  </text>
+</svg>
